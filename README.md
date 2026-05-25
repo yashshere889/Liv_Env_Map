@@ -7,7 +7,7 @@ Interactive map of Liverpool air-quality sensor locations (POIs) with daily aver
 | Path | Description |
 |------|-------------|
 | `Liv_map.ipynb` | POI locations, data loading, and map generation |
-| `sensor_data/` | Quarterly CSV files (2024 Q1–Q4) per sensor |
+| `Sensor_data/` | Quarterly CSV files (2024 Q1–Q4) per sensor |
 | `liverpool_interactive_map.html` | Standalone map with date picker (open in a browser) |
 
 ## Setup
