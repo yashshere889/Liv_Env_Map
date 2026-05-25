@@ -1,5 +1,7 @@
 # Liverpool Environmental Sensor Map
 
+**Repository:** [github.com/yashshere889/Liv_Env_Map](https://github.com/yashshere889/Liv_Env_Map)
+
 Interactive map of Liverpool air-quality sensor locations (POIs) with daily averages for temperature, humidity, and particulate matter (PM1.0, PM2.5, PM10) from 2024 sensor readings.
 
 ## Contents
