@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Optional: course lab notebooks (remove lines below to include them)
+w01_intro.ipynb
+w02_staticMaps.ipynb
+w03_interactiveMaps.ipynb
+w04_webArch.ipynb
+w06_OSM.ipynb
+w07_pixelsToPatterns.ipynb
+w09_mobility.ipynb
+w10_dashboards.ipynb
+lecture08.ipynb
